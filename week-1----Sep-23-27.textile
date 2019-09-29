@@ -9,7 +9,8 @@
 2. Readme of the repository is modified.
 3. An issue is created and assigned to me.
 4. Wikidata API is investigated, several types of requests are submitted.
-5. By using the following code as a baseline, the following api requests has been done for the following types of requests:
+5. GIT system has been analysed and which will be used for versioning of this project.
+6. By using the following code as a baseline, the following api requests has been done for the following types of requests:
 
    * Search for a title or text
    * Fetch results in an OpenSearch format
