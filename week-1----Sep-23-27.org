@@ -10,11 +10,13 @@
 3. An issue is created and assigned to me.
 4. Wikidata API is investigated, several types of requests are submitted.
 5. By using the following code as a baseline, the following api requests has been done for the following types of requests:
-     -Search for a title or text
-     -Fetch results in an OpenSearch format
-     -Search for wiki pages near a location
-     -Search for a language
-     -Perform a prefix search for page titles
 
-`asdsad
+   * Search for a title or text
+   * Fetch results in an OpenSearch format
+   * Search for wiki pages near a location
+   * Search for a language
+   * Perform a prefix search for page titles
+
+`
+#!/usr/bin/python3
 `
