@@ -70,7 +70,7 @@ There will be two types of contrubitions. In the first scenario, people can open
 | Requirement ID: | FR3 |
 | ------------- | ------------- |
 | Requirement Title: | Community Page |
-| Requirement: | Authenticated users can create a community with a named tag. Users can insert structurted data with predetermined labels and tags |
+| Requirement: |<ul><li>Authenticated users can create a community with a named tag. Users can insert structurted data with predetermined labels and tags.</li></ul><ul><li>People can create community for emergency need lists and organized events, users can add or contribute the needings.</li></ul>
 
 ***
 
