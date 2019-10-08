@@ -8,13 +8,8 @@
 ***
 
 ****1.Introduction****
-In this project course, a community page that is used to share structured data or emergency need list will be created.
 
-1.1. Purpose
-
-1.2. Scope
-
-
+In this project course, a community page that is used to share structured data or emergency need list will be created. By using the community application people can share structured data with predetermined labels and types of their common interests. Also for emergency cases or charity organizations, people can create emergency need list and other people can contribute them in an organized way.
 
 ***
 
