@@ -85,7 +85,7 @@ There will be two types of contrubitions. In the first scenario, people can open
 | Requirement: | ordinary and authenticated users can search the communities with a keyword and can read or retrieve  desired ones.|
 
 
-| Requirement ID: | FR5 |
+| Requirement ID: | FR6 |
 | ------------- | ------------- |
 | Requirement Title: | private communities |
 | Requirement: | private communities should only be seen by the authorized people who are authorized by community leader |
