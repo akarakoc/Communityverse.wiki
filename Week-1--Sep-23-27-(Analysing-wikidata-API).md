@@ -47,6 +47,8 @@ if __name__== "__main__":
 
 ***
 ### Wikidata Query Service
+
+### Searching cats:
 <pre><code>
 SELECT ?item ?itemLabel 
 WHERE 
@@ -56,9 +58,25 @@ WHERE
 }
 </code></pre>
 
+### Query result:
+
 
 | Item | Item Label |
 | ------------- | ------------- |
 | [wd:Q378619](https://www.wikidata.org/wiki/Q378619) | cat|
 | [wd:Q677525](https://www.wikidata.org/wiki/Q677525)| Orangey|
 | : | : |
+
+
+### Searching number of wikidata users:
+<pre><code>
+SELECT (COUNT(?item) AS ?count)
+WHERE {
+	?item wdt:P31 wd:Q5 .
+}
+</pre></code>
+
+### Query result:
+<pre><code>
+5455064
+</pre></code>
