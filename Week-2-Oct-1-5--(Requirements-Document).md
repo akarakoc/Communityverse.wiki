@@ -15,7 +15,7 @@ In this project course, a community page that is used to share structured data o
 
 ****2.Overall description****
 
-2.1. Product perspective
+The application will be web based. People can see the community pages and contents both authenticated and unauthenticated. However only authenticated and authorized people can change or insert data to the application. In ordert to do that people first log in the page, then they can either create community or contribute existing community. 
 
 ***
 ****3.Requirements****
