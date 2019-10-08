@@ -33,7 +33,7 @@ There will be two types of contrubitions. In the first scenario, people can open
 | Requirement ID: | NR2 |
 | ------------- | ------------- |
 | Requirement Title: | Hardware |
-| Requirement: |  Application will be hosted on a web server which may be on-premise or cloud IaaS |
+| Requirement: |  Application will be hosted on a web server which may be on-premise or cloud IaaS. |
 
 | Requirement ID: | NR3 |
 | ------------- | ------------- |
@@ -43,12 +43,12 @@ There will be two types of contrubitions. In the first scenario, people can open
 | Requirement ID: | NR4 |
 | ------------- | ------------- |
 | Requirement Title: | Communication |
-| Requirement: |  Users will communicate with the application over HTTP/HTTPS ports. Also application and database will connect via correspondig port|
+| Requirement: |  Users will communicate with the application over HTTP/HTTPS ports. Also application and database will connect via correspondig port. |
 
 | Requirement ID: | NR5 |
 | ------------- | ------------- |
 | Requirement Title: | Performance|
-| Requirement: | The server should handle multiple connections and multiple user interactions with minimum latency and performance issue|
+| Requirement: | The server should handle multiple connections and multiple user interactions with minimum latency and performance issues. |
 
 
 ***
@@ -64,7 +64,7 @@ There will be two types of contrubitions. In the first scenario, people can open
 | Requirement ID: | FR2 |
 | ------------- | ------------- |
 | Requirement Title: | User Profile |
-| Requirement: | Users can edit their profiles, add connections and tag their interest topics |
+| Requirement: | Users can edit their profiles, add connections and tag their interest topics. |
 
 
 | Requirement ID: | FR3 |
@@ -82,14 +82,19 @@ There will be two types of contrubitions. In the first scenario, people can open
 | Requirement ID: | FR5 |
 | ------------- | ------------- |
 | Requirement Title: | Search |
-| Requirement: | ordinary and authenticated users can search the communities with a keyword and can read or retrieve  desired ones.|
+| Requirement: | Ordinary and authenticated users can search the communities with a keyword and can read or retrieve  desired ones.|
 
 
 | Requirement ID: | FR6 |
 | ------------- | ------------- |
-| Requirement Title: | private communities |
-| Requirement: | private communities should only be seen by the authorized people who are authorized by community leader |
+| Requirement Title: |Pprivate communities |
+| Requirement: | Private communities should only be seen by the authorized people who are authorized by community leader. |
 
+
+| Requirement ID: | FR7 |
+| ------------- | ------------- |
+| Requirement Title: | Wikidata Links |
+| Requirement: | Users should navigate the corresponding page when click the suggested tags.|
 
 ***
 
