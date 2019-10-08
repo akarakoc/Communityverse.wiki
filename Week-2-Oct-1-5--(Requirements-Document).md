@@ -1,5 +1,5 @@
 **Task**
--Setting up project repository and investigation of wikidata API
+-Creating requirements document
 
 **Duration**
 ~3hours
