@@ -8,8 +8,8 @@
 ***
 
 ****1.Introduction****
-***
 In this project course, a community page that is used to share structured data or emergency need list will be created.
+
 1.1. Purpose
 
 1.2. Scope
