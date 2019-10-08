@@ -1,10 +1,10 @@
-**Task**
+### Task
 -Setting up project repository and investigation of wikidata API
 
-**Duration**
+### Duration
 ~3hours
 
-**Type of work**
+### Type of work
 1. SWE573 repository has been created
 2. Readme of the repository is modified.
 3. An issue is created and assigned to me.
