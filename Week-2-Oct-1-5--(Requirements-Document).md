@@ -17,7 +17,7 @@ In this project course, a community page that is used to share structured data o
 
 The application will be based on web. People can see community pages and contents as an authenticated or unauthenticated user. However only authenticated and authorized user can change or insert data to the application. In order to do this, people should first log on the page. Then they can either create community or contribute existing community. 
 
-There will be two types of contrubitions. In the first scenario, people can open a community and share their structured data in there. Community users can insert additional data and enrich them. Data types and labels will be determined by community lead who is the creator of the community. Community lead also can give permission to other users to do this activities. For the second scenario, in emergency cases or some kind of organized events, people can open a community and make a emergency need list. The contributers  supply needings in an organized way.
+There will be two types of contrubitions. In the first scenario, people can open a community and share their structured data in there. Community users can insert additional data and enrich them. Data types and labels will be determined by community lead who is the creator of the community. Community lead also can give permission to other users to do this activities. For the second scenario, in emergency cases or some kind of organized events, people can open a community and make an emergency need list. The contributers  supply needings in an organized way.
 
 ***
 ****3.Requirements****
