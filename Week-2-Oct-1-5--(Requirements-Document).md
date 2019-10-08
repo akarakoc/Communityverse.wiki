@@ -27,7 +27,7 @@ There will be two types of contrubitions. In the first scenario, people can open
 | Requirement ID: | NR1 |
 | ------------- | ------------- |
 | Requirement Title: | User Interface |
-| Requirement: |<ul>GUI will be web based page and include the folllowing pages<li>Login page</li><li>User profile</li><li>Community page </li></ul> |
+| Requirement: |GUI will be web based page and include the folllowing pages:<ul><li>Login page</li><li>User profile</li><li>Community page </li></ul> |
 
 
 3.2. Functional requirements
