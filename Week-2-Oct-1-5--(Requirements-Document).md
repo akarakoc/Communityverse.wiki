@@ -60,6 +60,13 @@ There will be two types of contrubitions. In the first scenario, people can open
 | ------------- | ------------- |
 | Requirement Title: | Registration |
 | Requirement: | Users should register via registration page in order to create or contribute communities. Registration should be via username, e-mail address and password. After submitting these approval e-mail should be sent by the server and after clicking the link user should registered to the system. |
+
+| Requirement ID: | FR2 |
+| ------------- | ------------- |
+| Requirement Title: | User Profile |
+| Requirement: | Users can edit their profiles, add connections and tag their interest topics |
+
+
 ***
 
 
