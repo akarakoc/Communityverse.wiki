@@ -24,13 +24,14 @@ There will be two types of contrubitions. In the first scenario, people can open
 
 3.1. Non-Functional requirements
 
+| Requirement ID: | NR1 |
+| ------------- | ------------- |
+| User interface: | In order to interact the application, web gui should be created. There should be login page, user profile, community pages |
+
+
 3.2. Functional requirements
 
 ***
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
 
  
