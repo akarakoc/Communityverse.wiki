@@ -50,6 +50,10 @@ There will be two types of contrubitions. In the first scenario, people can open
 | Requirement Title: | Performance|
 | Requirement: | The server should handle multiple connections and multiple user interactions with minimum latency and performance issue|
 
+
+***
+
+
 3.2. Functional requirements
 
 | Requirement ID: | FR1 |
