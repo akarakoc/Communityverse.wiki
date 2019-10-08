@@ -45,6 +45,10 @@ There will be two types of contrubitions. In the first scenario, people can open
 | Requirement Title: | Communication |
 | Requirement: |  Users will communicate with the application over HTTP/HTTPS ports. Also application and database will connect via correspondig port|
 
+| Requirement ID: | NR5 |
+| ------------- | ------------- |
+| Requirement Title: | Performance|
+| Requirement: | The server should handle multiple connections and multiple user interactions with minimum latency and performance issue|
 
 3.2. Functional requirements
 
