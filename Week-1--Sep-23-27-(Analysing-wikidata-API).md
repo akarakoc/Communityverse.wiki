@@ -55,3 +55,10 @@ WHERE
   SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en". }
 }
 </code></pre>
+
+
+| Item | Item Label |
+| ------------- | ------------- |
+| [wd:Q378619](https://www.wikidata.org/wiki/Q378619) | cat|
+| [wd:Q677525](https://www.wikidata.org/wiki/Q677525)| Orangey|
+| : | : |
