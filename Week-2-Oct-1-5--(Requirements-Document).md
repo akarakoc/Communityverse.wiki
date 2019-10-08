@@ -96,6 +96,17 @@ There will be two types of contrubitions. In the first scenario, people can open
 | Requirement Title: | Wikidata Links |
 | Requirement: | Users should navigate the corresponding page when click the suggested tags.|
 
+
+| Requirement ID: | FR8 |
+| ------------- | ------------- |
+| Requirement Title: | Community Content |
+| Requirement: | Community leader should create data types and names which users can enrich|
+
+| Requirement ID: | FR9 |
+| ------------- | ------------- |
+| Requirement Title: | Data types |
+| Requirement: | People can insert text, file(audio,video,document), and other structured data to the system |
+
 ***
 
 
