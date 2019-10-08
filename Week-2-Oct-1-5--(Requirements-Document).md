@@ -29,6 +29,14 @@ There will be two types of contrubitions. In the first scenario, people can open
 | User interface: | In order to interact the application, web gui should be created. There should be login page, user profile, community pages |
 
 
+| Requirement ID: | NR1 |
+| ------------- | ------------- |
+| Requirement Title: | User Interface |
+| Requirement: | * GUI will be web based page and include the folllowing pages
+* Login page
+* User profile
+* Community page |
+
 3.2. Functional requirements
 
 ***
