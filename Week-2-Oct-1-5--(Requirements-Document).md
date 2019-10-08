@@ -17,7 +17,7 @@ In this project course, a community page that is used to share structured data o
 
 The application will be based on web. People can see community pages and contents as an authenticated or unauthenticated user. However only authenticated and authorized user can change or insert data to the application. In order to do this, people should first log on the page. Then they can either create community or contribute existing community. 
 
-There will be two types of contrubitions. In the first scenario, people can open a community and share their structured data in there. Community users can insert additional data and enrich them. Data types and labels will be determined by community lead who is the creator of the community. Community lead also can give permission to other users to do this activities. For the second scenario, in emergency cases or some kind of organized events, people can open a community and make an emergency need list. The contributers  supply needings in an organized way.
+There will be two types of contrubitions. In the first scenario, people can open a community and share their structured data in there. Community users can insert additional data and enrich them. Data types and labels will be determined by community lead who is the creator of the community. Community lead also can give permission to other users to do this activities. For the second scenario, in emergency cases or some kind of organized events, people can open a community and make an emergency need list. The contributers supply needings in an organized way.
 
 ***
 ****3.Requirements****
@@ -43,7 +43,7 @@ There will be two types of contrubitions. In the first scenario, people can open
 | Requirement ID: | NR4 |
 | ------------- | ------------- |
 | Requirement Title: | Communication |
-| Requirement: |  Users will communicate with the application over HTTP/HTTPS ports. Also application and database will connect via correspondig port. |
+| Requirement: |  Users will communicate with the application over HTTP/HTTPS ports. Also application and database will connect via correspondig DB (localhost or remote) port. |
 
 | Requirement ID: | NR5 |
 | ------------- | ------------- |
@@ -59,7 +59,7 @@ There will be two types of contrubitions. In the first scenario, people can open
 | Requirement ID: | FR1 |
 | ------------- | ------------- |
 | Requirement Title: | Registration |
-| Requirement: | Users should register via registration page in order to create or contribute communities. Registration should be via username, e-mail address and password. After submitting these approval e-mail should be sent by the server and after clicking the link user should registered to the system. |
+| Requirement: | Users should register via registration page in order to create or contribute communities. Registration should be via username, e-mail address and password. After submitting this information, approval e-mail should be sent to the user and after clicking on the link, user should registered to the system. |
 
 | Requirement ID: | FR2 |
 | ------------- | ------------- |
@@ -76,7 +76,7 @@ There will be two types of contrubitions. In the first scenario, people can open
 | Requirement ID: | FR4 |
 | ------------- | ------------- |
 | Requirement Title: | Suggestions |
-| Requirement: | In each community page, related wikidata suggestions should be emerged to the users input panel and users should choose the appropriate ones.|
+| Requirement: | In each community page, related wikidata suggestions should be emerged to the users input panel and users should choose appropriate ones.|
 
 
 | Requirement ID: | FR5 |
@@ -94,7 +94,7 @@ There will be two types of contrubitions. In the first scenario, people can open
 | Requirement ID: | FR7 |
 | ------------- | ------------- |
 | Requirement Title: | Wikidata Links |
-| Requirement: | Users should navigate the corresponding page when click the suggested tags.|
+| Requirement: | Users should navigate the corresponding wikidata page when click the suggested tags.|
 
 
 | Requirement ID: | FR8 |
