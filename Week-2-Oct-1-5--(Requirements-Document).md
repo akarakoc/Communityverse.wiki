@@ -30,6 +30,12 @@ There will be two types of contrubitions. In the first scenario, people can open
 | Requirement: |GUI will be web based page and include the folllowing pages:<ul><li>Login page</li><li>User profile</li><li>Community page </li></ul> |
 
 
+| Requirement ID: | NR2 |
+| ------------- | ------------- |
+| Requirement Title: | Hardware |
+| Requirement: |  Application will be hosted on a web server which may be on-premise or cloud IaaS |
+
+
 3.2. Functional requirements
 
 ***
