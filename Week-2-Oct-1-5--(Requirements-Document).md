@@ -9,7 +9,7 @@
 
 ****1.Introduction****
 
-In this project course, a community page that is used to share structured data or emergency need list will be created. By using the community application people can share structured data with predetermined labels and types of their common interests. Also for emergency cases or charity organizations, people can create emergency need list and other people can contribute them in an organized way.
+In this project course, a community page will be created in order to share structured data or emergency need lists by people. By using the community application, people can share structured data with predetermined labels and types of their common interests. Also for emergency cases or charity organizations, people can create emergency need list and other people can contribute them in an organized way.
 
 ***
 
@@ -76,7 +76,7 @@ There will be two types of contrubitions. In the first scenario, people can open
 | Requirement ID: | FR4 |
 | ------------- | ------------- |
 | Requirement Title: | Suggestions |
-| Requirement: | In each community page, related wikidata suggestions should be emerged to the users input panel and users should choose appropriate ones.|
+| Requirement: | In each community page, related wikidata suggestions should be emerged to the users input panel and users can choose appropriate ones.|
 
 
 | Requirement ID: | FR5 |
@@ -87,14 +87,14 @@ There will be two types of contrubitions. In the first scenario, people can open
 
 | Requirement ID: | FR6 |
 | ------------- | ------------- |
-| Requirement Title: |Pprivate communities |
+| Requirement Title: |Private communities |
 | Requirement: | Private communities should only be seen by the authorized people who are authorized by community leader. |
 
 
 | Requirement ID: | FR7 |
 | ------------- | ------------- |
 | Requirement Title: | Wikidata Links |
-| Requirement: | Users should navigate the corresponding wikidata page when click the suggested tags.|
+| Requirement: | Users should be navigated the corresponding wikidata page when they click the suggested tags.|
 
 
 | Requirement ID: | FR8 |
