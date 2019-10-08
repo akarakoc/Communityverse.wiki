@@ -52,6 +52,10 @@ There will be two types of contrubitions. In the first scenario, people can open
 
 3.2. Functional requirements
 
+| Requirement ID: | FR1 |
+| ------------- | ------------- |
+| Requirement Title: | Registration |
+| Requirement: | Users should register via registration page in order to create or contribute communities. Registration should be via username, e-mail address and password. After submitting these approval e-mail should be sent by the server and after clicking the link user should registered to the system. |
 ***
 
 
