@@ -35,6 +35,11 @@ There will be two types of contrubitions. In the first scenario, people can open
 | Requirement Title: | Hardware |
 | Requirement: |  Application will be hosted on a web server which may be on-premise or cloud IaaS |
 
+| Requirement ID: | NR3 |
+| ------------- | ------------- |
+| Requirement Title: | Software |
+| Requirement: |  Following software components will be used in order to run the application:<ul><li>Front-End: Styling framework, javascript</li><li>Back-End: backend framework</li><li>Database</li><li>Web service</li></ul>|
+
 
 3.2. Functional requirements
 
