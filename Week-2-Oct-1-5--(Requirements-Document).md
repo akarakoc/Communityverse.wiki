@@ -67,6 +67,11 @@ There will be two types of contrubitions. In the first scenario, people can open
 | Requirement: | Users can edit their profiles, add connections and tag their interest topics |
 
 
+| Requirement ID: | FR3 |
+| ------------- | ------------- |
+| Requirement Title: | Community Page |
+| Requirement: | Authenticated users can create a community with a named tag. Users can insert structurted data with predetermined labels and tags |
+
 ***
 
 
