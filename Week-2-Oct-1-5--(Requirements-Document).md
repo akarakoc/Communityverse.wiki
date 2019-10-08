@@ -1,13 +1,13 @@
-**Task**
+### Task
 -Creating requirements document
 
-**Duration**
+### Duration 
 ~3hours
 
-**Type of work**
+### Type of work
 ***
 
-1.Introduction
+****1.Introduction****
 ***
 
 1.1. Purpose
@@ -18,12 +18,12 @@
 
 ***
 
-2.Overall description
+****2.Overall description****
 
 2.1. Product perspective
 
 ***
-3.Requirements
+****3.Requirements****
 
 3.1. Non-Functional requirements
 
