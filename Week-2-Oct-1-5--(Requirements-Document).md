@@ -79,6 +79,18 @@ There will be two types of contrubitions. In the first scenario, people can open
 | Requirement: | In each community page, related wikidata suggestions should be emerged to the users input panel and users should choose the appropriate ones.|
 
 
+| Requirement ID: | FR5 |
+| ------------- | ------------- |
+| Requirement Title: | Search |
+| Requirement: | ordinary and authenticated users can search the communities with a keyword and can read or retrieve  desired ones.|
+
+
+| Requirement ID: | FR5 |
+| ------------- | ------------- |
+| Requirement Title: | private communities |
+| Requirement: | private communities should only be seen by the authorized people who are authorized by community leader |
+
+
 ***
 
 
