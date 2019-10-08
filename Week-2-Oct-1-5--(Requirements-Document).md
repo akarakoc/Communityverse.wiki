@@ -2,7 +2,7 @@
 -Creating requirements document
 
 ### Duration 
-~3hours
+~6 hours
 
 ### Type of work
 ***
