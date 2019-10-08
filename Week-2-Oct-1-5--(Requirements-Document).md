@@ -40,6 +40,11 @@ There will be two types of contrubitions. In the first scenario, people can open
 | Requirement Title: | Software |
 | Requirement: |  Following software components will be used in order to run the application:<ul><li>Front-End: styling framework, javascript</li><li>Back-End: backend framework</li><li>Database</li><li>Web service</li></ul>|
 
+| Requirement ID: | NR4 |
+| ------------- | ------------- |
+| Requirement Title: | Communication |
+| Requirement: |  Users will communicate with the application over HTTP/HTTPS ports. Also application and database will connect via correspondig port|
+
 
 3.2. Functional requirements
 
