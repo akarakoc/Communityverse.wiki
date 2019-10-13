@@ -105,7 +105,7 @@ There will be two types of contributions. In the first scenario, people can open
 | Requirement ID: | FR9 |
 | ------------- | ------------- |
 | Requirement Title: | Data types |
-| Requirement: | People can insert text, file(audio,video,document), and other structured data to the system |
+| Requirement: | People can determine and insert text, file(audio,video,document), and other structured data to the system |
 
 ***
 
