@@ -9,7 +9,7 @@
 
 ****1.Introduction****
 
-In this project course, a community page will be created in order to share structured data or emergency need lists by people. By using the community application, people can share structured data with predetermined labels and types of their common interests. Also for emergency cases or charity organizations, people can create emergency need list and other people can contribute them in an organized way.
+In this project course, a community page will be created in order to share structured data or emergency need lists by people. By using the community application, people can share structured dat types of their common interests. Also for emergency cases or charity organizations, people can create emergency need list and other people can contribute them in an organized way.
 
 ***
 
@@ -17,7 +17,7 @@ In this project course, a community page will be created in order to share struc
 
 The application will be based on web. People can see community pages and contents as an authenticated or unauthenticated user. However only authenticated and authorized user can change or insert data to the application. In order to do this, people should first log on the page. Then they can either create community or contribute existing community. 
 
-There will be two types of contrubitions. In the first scenario, people can open a community and share their structured data at there. Community users can insert additional data and enrich them. Data types and labels will be determined by community lead who is the creator of the community. Community lead also can give permission to other users to do this activities. For the second scenario, in emergency cases or some kind of organized events, people can open a community and make an emergency need list. The contributers supply needings in an organized way.
+There will be two types of contributions. In the first scenario, people can open a community and share their structured data at there. Community users can insert additional data and enrich them. Data types and labels will be determined by community lead who is the creator of the community. Community lead also can give permission to other users to do this activities. For the second scenario, in emergency cases or some kind of organized events, people can open a community and make an emergency need list. The contributors supply needing in an organized way.
 
 ***
 ****3.Requirements****
@@ -70,7 +70,7 @@ There will be two types of contrubitions. In the first scenario, people can open
 | Requirement ID: | FR3 |
 | ------------- | ------------- |
 | Requirement Title: | Community Page |
-| Requirement: |<ul><li>Authenticated users can create a community with a named tag. Users can insert structurted data with predetermined labels and tags.</li></ul><ul><li>People can create community for emergency need lists and organized events, users can add or contribute the needings.</li></ul>
+| Requirement: |<ul><li>Authenticated users can create a community with a name and description. Community builder and users can insert structured data types with  tags.</li></ul><ul><li>People can also create community for emergency need lists and organized events, users can add or contribute the needing.</li></ul>
 
 
 | Requirement ID: | FR4 |
