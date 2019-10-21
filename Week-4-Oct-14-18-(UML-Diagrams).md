@@ -8,3 +8,9 @@
 ***
 
 ****1.Use Case Diagrams****
+
+### Login/Register
+![](https://github.com/akarakoc/SWE573/blob/master/UML/Login-Register.png)
+
+### Add Community
+![](https://github.com/akarakoc/SWE573/blob/master/UML/Add%20Community.png)
