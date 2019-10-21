@@ -22,7 +22,7 @@
 ![](https://github.com/akarakoc/SWE573/blob/master/UML/Manage%20Profile.png)
 
 ### Search Community/DataType
-![](https://github.com/akarakoc/SWE573/blob/master/UML/Search.png)
+![](https://github.com/akarakoc/SWE573/blob/master/UML/SearchUse.png)
 
 ***
 ****2.Sequence Diagrams****
