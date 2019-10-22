@@ -33,7 +33,7 @@
 ****Registration****
 ![](https://github.com/akarakoc/SWE573/blob/master/UML/Registration.png)
 
-****Create Community ****
+****Create Community****
 ![](https://github.com/akarakoc/SWE573/blob/master/UML/Community%20Create.png)
 
 ****Add Datatype****
