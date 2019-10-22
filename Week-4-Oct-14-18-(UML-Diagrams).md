@@ -48,5 +48,5 @@
 ***
 ### 3.Class Diagrams
 
-****Class Diagram***
+****Class Diagram****
 ![](https://github.com/akarakoc/SWE573/blob/master/UML/class.png)
