@@ -9,7 +9,7 @@
 
 ### 1.Use Case Diagrams
 
-**** Login/Register ****
+****Login/Register****
 ![](https://github.com/akarakoc/SWE573/blob/master/UML/Login-Register.png)
 
 **** Add Community ****
