@@ -7,46 +7,46 @@
 ### Type of work
 ***
 
-****1.Use Case Diagrams****
+### 1.Use Case Diagrams
 
-### Login/Register
+**** Login/Register ****
 ![](https://github.com/akarakoc/SWE573/blob/master/UML/Login-Register.png)
 
-### Add Community
+**** Add Community ****
 ![](https://github.com/akarakoc/SWE573/blob/master/UML/Add%20Community.png)
 
-### Manage DataType
+**** Manage DataType ****
 ![](https://github.com/akarakoc/SWE573/blob/master/UML/Add-Edit-Delete%20Data.png)
 
-### Manage Profile
+**** Manage Profile ****
 ![](https://github.com/akarakoc/SWE573/blob/master/UML/Manage%20Profile.png)
 
-### Search Community/DataType
+**** Search Community/DataType ****
 ![](https://github.com/akarakoc/SWE573/blob/master/UML/SearchUse.png)
 
 ***
-****2.Sequence Diagrams****
+### 2.Sequence Diagrams
 
-### Login
+**** Login ****
 ![](https://github.com/akarakoc/SWE573/blob/master/UML/Login.png)
 
-### Registration
+**** Registration ****
 ![](https://github.com/akarakoc/SWE573/blob/master/UML/Registration.png)
 
-### Create Community
+**** Create Community ****
 ![](https://github.com/akarakoc/SWE573/blob/master/UML/Community%20Create.png)
 
-### Add Datatype
+**** Add Datatype ****
 ![](https://github.com/akarakoc/SWE573/blob/master/UML/Add%20Data.png)
 
-### Manage Datatype
+**** Manage Datatype ****
 ![](https://github.com/akarakoc/SWE573/blob/master/UML/Edit%20Data.png)
 
-### Search Community/DataType
+**** Search Community/DataType ****
 ![](https://github.com/akarakoc/SWE573/blob/master/UML/Search.png)
 
 ***
-****2.Class Diagram****
+### 3.Class Diagrams
 
-### Class Diagram
+**** Class Diagram***
 ![](https://github.com/akarakoc/SWE573/blob/master/UML/class.png)
