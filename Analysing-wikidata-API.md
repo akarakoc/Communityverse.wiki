@@ -64,7 +64,7 @@ WHERE
 | Item | Item Label |
 | ------------- | ------------- |
 | [wd:Q378619](https://www.wikidata.org/wiki/Q378619) | cat|
-| [wd:Q677525](https://www.wikidata.org/wiki/Q677525)| Orangey|
+| [wd:Q677525](https://www.wikidata.org/wiki/Q677525)| Orange|
 | : | : |
 
 
